@@ -1,0 +1,35 @@
+ds,yhat,hospital,Status,Suggestion
+2025-01-01,120.00000120792723,GH Chennai,Normal,Normal operation
+2025-01-02,130.00000157113433,GH Chennai,Normal,Normal operation
+2025-01-05,150.00000129582668,GH Chennai,Normal,Normal operation
+2025-01-07,160.00000165928893,GH Chennai,Normal,Normal operation
+2025-01-09,200.00000214232352,GH Chennai,Normal,Normal operation
+2025-01-11,210.0000020536307,GH Chennai,Normal,Normal operation
+2025-01-13,250.00000226976,GH Chennai,Overload,Prepare extra resources
+2025-01-15,260.0000022883266,GH Chennai,Overload,Prepare extra resources
+2025-01-17,300.00000250898813,GH Chennai,Overload,Increase beds + staff
+2025-01-19,310.0000022353711,GH Chennai,Overload,Increase beds + staff
+2025-01-20,346.51001637628383,GH Chennai,Overload,Increase beds + staff
+2025-01-21,329.62675837784695,GH Chennai,Overload,Increase beds + staff
+2025-01-22,365.05355405040837,GH Chennai,Overload,Increase beds + staff
+2025-01-23,379.5134631042042,GH Chennai,Overload,Increase beds + staff
+2025-01-24,405.05355427108793,GH Chennai,Overload,Increase beds + staff
+2025-01-25,400.2130251823213,GH Chennai,Overload,Increase beds + staff
+2025-01-26,415.053553997421,GH Chennai,Overload,Increase beds + staff
+2025-01-03,128.36916734483464,Apollo Chennai,Normal,Normal operation
+2025-01-04,135.5482194923907,Apollo Chennai,Normal,Normal operation
+2025-01-06,172.7521460431307,Apollo Chennai,Normal,Normal operation
+2025-01-08,180.00004184557562,Apollo Chennai,Normal,Normal operation
+2025-01-10,216.6308627112012,Apollo Chennai,Normal,Normal operation
+2025-01-12,230.00027002233804,Apollo Chennai,Normal,Normal operation
+2025-01-14,240.00026629239392,Apollo Chennai,Normal,Normal operation
+2025-01-16,280.0002468203289,Apollo Chennai,Overload,Prepare extra resources
+2025-01-18,294.451681930786,Apollo Chennai,Overload,Prepare extra resources
+2025-01-20,327.2478683597987,Apollo Chennai,Overload,Increase beds + staff
+2025-01-21,312.8348714801879,Apollo Chennai,Overload,Increase beds + staff
+2025-01-22,330.08802389449704,Apollo Chennai,Overload,Increase beds + staff
+2025-01-23,352.83485259717156,Apollo Chennai,Overload,Increase beds + staff
+2025-01-24,362.3111056128931,Apollo Chennai,Overload,Increase beds + staff
+2025-01-25,367.2862877075979,Apollo Chennai,Overload,Increase beds + staff
+2025-01-26,375.66948024750326,Apollo Chennai,Overload,Increase beds + staff
+2025-01-27,400.0824741366189,Apollo Chennai,Overload,Increase beds + staff
